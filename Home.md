@@ -239,15 +239,29 @@
 
 所以，提出新的命题是西方文明前进的强大动力！每提出一个新的观点，就意味着知识的大厦要前进一步：或见证伪，或得到更高、更具普遍性的命题！这使得西方文明成为一个可以不断累计、不但溯及终极真理的文明！
 ## 命题的逻辑基本原理
-真命题的逆否命题必定是真命题, 伪命题的逆否命题必定是伪命题, 比如
+真命题的逆否命题必定是真命题, 伪命题的逆否命题必定是伪命题, 逆命题或者否命题的真伪与自身无关, 比如
 
-镧系元素是金属元素(, 真命题)
+镧系元素是金属元素(, **真命题**)
 
 金属元素是镧系元素(逆命题, 伪命题)
 
 镧系元素不是金属元素(否命题, 伪命题)
 
-非金属元素不是镧系元素(逆否命题, 真命题)
+非金属元素不是镧系元素(**逆否命题**, **真命题**)
+##
+又比如中国人不一定是シピシ党圆(, **真命题**)
+
+シピシ党圆不一定是中国人(逆命题、否命题、逆否命题, **真命题**)
+##
+猪肉、猪肉绦虫、乙醇、铅汞砷镉钡锑是哈拉姆(, **真命题**)
+
+哈拉姆是猪肉、猪肉绦虫、乙醇、铅汞砷镉钡锑(逆命题, 真命题)
+
+猪肉、猪肉绦虫、乙醇、铅汞砷镉钡锑不是哈拉姆(否命题, 伪命题)
+
+清真不是猪肉、猪肉绦虫(逆否命题, **真命题**)
+
+此处的清真是从维吾尔族等等民族的传统文化视角来说的, 且对其他民族(比如汉族)有效(比如购买清真雪糕、清真炸串、清真糖果), 不一定与宗教有关
 ## 逻辑、数理化与一神信仰, 为什么西方科学家都选择了信上帝(不一定是圣经意味的上帝)
 逻辑理性这个系统大家应该都很熟悉, 这是人类哲学和科学的基本思维方式, 也是我们进行理性思考的工具. 为什么数理化让无数人穷究不舍? 就是它裡面 包含了极其丰富严谨的逻辑推理, 使人感到极大的思维享受. 更重要的是, 这些逻辑推理总是能得到可靠的结论, 帮助我们揭示未知的事件! 数理化帮助我们确认了这样的信念: 通过因果关系和逻辑理性, 我们可以根据已知的线索推理出整个未知世界!
 
@@ -278,7 +292,9 @@
 ## 愛與憎
 愛與憎者, 動物與人精神運動之所生也. 夫愛者, 是以靈魂自願結合於所美之象; 憎者, 有害之客體現於靈魂之面前而所生也, 使動物精神極催靈魂而避之.
 #### 本德之異
-實爲趋利避害之心所擇也, 以自繇意志而靈魂而爲之. 於愛之激情, 則吾與其皆整體; 於憎之激情, 則吾之作整體以惟壹, 絕於其所惡. 愛亦分[物欲]之愛, 若財産, 若美食, 若美色, 若權勢, 實愛己也, 以成其占有欲. 亦有仁慈之愛, 若愛真理, 愛諍友, 愛懿行, 其衹求付而不求報爾
+實爲趋利避害之心所擇也, 以自繇意志而靈魂而爲之. 於愛之激情, 則吾與其皆整體; 於憎之激情, 則吾之作整體以惟壹, 絕於其所惡. 愛亦分物質之愛, 若財産, 若美食, 若美色, 若權勢, 實愛己也, 以成其占有欲. 亦有仁慈之愛, 若愛真理, 愛諍友, 愛懿行, 其衹求付而不求報爾
+
+需要注意的是, 物質之爱(爱己)并不一定是恶; 无私之爱也并不一定是善: 比如满足穷苦人民的衣食(物质之爱), 虽然增加了人民爱自己的心理, 但也同时增加了人民爱真理、爱诤友、爱道德等等无私之爱的心理; 而给シピシ自愿无私打工的人, 由于帮助了邪恶势力助桀为虐, 因此他的无私公益也是有恶的, 尤其是明知シピシ邪恶而无私奉献给シピシ这一情况, 这简直是邪恶. 
 
 >![blacke(thaumii's seer)](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e021ca1e-34f2-4cb5-a733-086d5ee238bc/dk0nt94-3015f43f-21b9-40a2-81ef-129e8bea4170.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2UwMjFjYTFlLTM0ZjItNGNiNS1hNzMzLTA4NmQ1ZWUyMzhiY1wvZGswbnQ5NC0zMDE1ZjQzZi0yMWI5LTQwYTItODFlZi0xMjllOGJlYTQxNzAucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.UnCBMn2prpMnFgQjqqd9Wk8vCx2rn1snuwdl6j04S3k)
 ![calcium](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e021ca1e-34f2-4cb5-a733-086d5ee238bc/djwghvs-7211d601-15c3-49f4-8d48-76ab74618208.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2UwMjFjYTFlLTM0ZjItNGNiNS1hNzMzLTA4NmQ1ZWUyMzhiY1wvZGp3Z2h2cy03MjExZDYwMS0xNWMzLTQ5ZjQtOGQ0OC03NmFiNzQ2MTgyMDgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.QbM1yFlSrRGYBc5UKSvB0ocXksdR2svfrKpBe_BvsAI)
@@ -611,6 +627,11 @@ nln(a) = ln(aⁿ)
 
 没有形式体系的混沌文化，都是无法形成任何的累积的，即使教给这样的文化许多真理，它也没有能力将其建构为一个知识的体系！可以说，混沌和蒙昧的中国文化没有任何存在的价值，它给中国人造成了不可逭的伤害，现在应该到了被彻底淘汰的时候了！
 ## 中国的数学教育就是一场骗局！
+>士大夫评论
+> 
+>kwwl国的应试教育, 本质上就是用教育的名义, 扼杀下一代的诺贝尔奖种子. 
+> 
+>中国教育就是反真理, 就是为恶魔偶像献祭! 
 ### 概要
 数学的基本原理不断嚮人类证明二个要旨：  
 
